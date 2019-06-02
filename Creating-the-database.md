@@ -1,5 +1,3 @@
-# Creating the database
-
 This page will explain how to create the database, so the application can be used.
 
 ### Running the script
